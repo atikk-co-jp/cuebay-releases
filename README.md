@@ -1,19 +1,10 @@
 # Cuebay
 
-## Windows
+**[最新版をダウンロード](https://github.com/atikk-co-jp/cuebay-releases/releases/latest)**
 
-**[Windows 11 x64 用の画面共有 EXE をダウンロード](https://github.com/atikk-co-jp/cuebay-releases/releases/download/windows-v0.1.0/cuebay-screen-host.exe)**
+Mac 版、Windows 版、コマンドライン版を同じリリースページで配布しています。
 
-[使い方・リリース情報](https://github.com/atikk-co-jp/cuebay-releases/releases/tag/windows-v0.1.0)　｜　[日本語の手順書付き ZIP](https://github.com/atikk-co-jp/cuebay-releases/releases/download/windows-v0.1.0/cuebay-screen-host-windows-x64.zip)　｜　[SHA-256](https://github.com/atikk-co-jp/cuebay-releases/releases/download/windows-v0.1.0/SHA256SUMS)
+- **macOS（Apple シリコン）**　Mac 版の ZIP を展開し、Cuebay.app を「アプリケーション」に移動します。
+- **Windows 11 x64**　画面共有版の EXE をダブルクリックします。「登録コードを表示」から Mac・iPhone・iPad を登録すると、Windows の主画面を閲覧・操作できます。
 
-Windows の主画面を、登録した Mac・iPhone・iPad から閲覧・操作できます。EXE をダブルクリックして「登録コードを表示」から始めてください。旧版の登録も引き継げます。
-
-**共有を終えるには「共有を停止」を押してください。** ウィンドウを閉じると通知領域に常駐します。
-
-## macOS
-
-**[Mac 版の最新リリースを開く](https://github.com/atikk-co-jp/cuebay-releases/releases/latest)**
-
-## すべてのバージョン
-
-[リリース一覧](https://github.com/atikk-co-jp/cuebay-releases/releases)
+[過去のリリース](https://github.com/atikk-co-jp/cuebay-releases/releases)
